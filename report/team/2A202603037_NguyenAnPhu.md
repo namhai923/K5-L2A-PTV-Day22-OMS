@@ -1,31 +1,25 @@
 # Báo cáo cá nhân Day 22 OMS
 
-Sao chép mẫu này và đổi tên thành `<MSSV>_<HoTen>.md`. Viết họ tên không dấu, không có khoảng trắng. Có thể viết liền như `NguyenVanAn` hoặc ngăn từng phần bằng dấu gạch dưới như `Nguyen_Van_An`.
+Nguyễn An Phú - 2A202603037 - nhóm PTV
 
 ## Phần việc phụ trách
 
-Ghi phạm vi ảnh, loại nhãn và nhóm việc đã làm.
-```
-phạm vi ảnh: w11-w20
-loại nhãn: config\cvat_oms_labels.json
-việc đã làm: Đã sửa OMS w11-w20 được prelabel từ data\prelabels\work_noisy.xml
-```
+Mình sửa OMS lượt 1 cho wa11–wa20. Cả 10 ảnh này đều có prelabel nhiễu.
 
 ## Đóng góp và kiểm chéo
 
-Ghi đóng góp cụ thể, phần đã kiểm cho thành viên khác và một ca bạn đã giải quyết.
+Đầu tiên mình sửa 3 lỗi checker: wa11 gán sai ghế S1 (đổi thành S3), wa12 và wa19 thiếu belt. Ngoài ra còn mấy lỗi checker không bắt được:
+
+- Thiếu trẻ trong ghế trẻ ở wa13, wa17, wa18, và thiếu người S5 ở wa11.
+- Đồ vật bị gán thành người: thùng carton ở wa12, ba lô ở wa19.
+- Trẻ bị gán adult ở wa15, kèm thiếu child_seat S5.
+- Box trùng ở wa14.
+
+Sau khi sửa còn 24 box, 0 ERROR. Lượt 2 của Trịnh có kiểm lại wa11, wa13, wa15, wa17.
+
+Ca mình xử lý: ở wa13, box túi S5 của lượt 2 ngắn hơn của mình (IoU 0.857). Phóng to lên thì thân túi vẫn kéo dài vào chỗ tối, còn lượt 2 chỉ khoanh phần sáng. Nhóm giữ box của mình. Ảnh wa16 thì vẫn chưa chắc trong nôi có trẻ hay không, đang để `open`.
 
 ## Bằng chứng
 
-Ảnh đã xử lý:
-
-- [d22_wa11](../../data/images/d22_wa11.jpg)
-- [d22_wa12](../../data/images/d22_wa12.jpg)
-- [d22_wa13](../../data/images/d22_wa13.jpg)
-- [d22_wa14](../../data/images/d22_wa14.jpg)
-- [d22_wa15](../../data/images/d22_wa15.jpg)
-- [d22_wa16](../../data/images/d22_wa16.jpg)
-- [d22_wa17](../../data/images/d22_wa17.jpg)
-- [d22_wa18](../../data/images/d22_wa18.jpg)
-- [d22_wa19](../../data/images/d22_wa19.jpg)
-- [d22_wa20](../../data/images/d22_wa20.jpg)
+- `after/oms.xml` (wa11–wa20)
+- `qc/review_log.csv`: các dòng `fixed` từ wa11 đến wa19, lượt 2 của wa13, wa16 `open`

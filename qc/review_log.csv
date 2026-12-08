@@ -1,0 +1,31 @@
+image,issue,status,reason,reviewer
+d22_wa11.jpg,Prelabel E_SEAT_LAYOUT: person b1 gán S1 (ghế không có trên camera),fixed,"Hông nằm băng sau trái ảnh -> S3. Belt: ngực áo trắng thấy rõ, không có dây chéo -> not_fastened",Nguyễn Minh Nam Hải
+d22_wa11.jpg,"Prelabel thiếu person thứ hai ở ghế phải ảnh (người nghiêng, đầu sát mép phải)",fixed,"Thêm person S5 adult, belt unknown vì thân nghiêng và tối",Nguyễn Minh Nam Hải
+d22_wa12.jpg,Prelabel E_SCHEMA: person S3 thiếu thuộc tính belt,fixed,"Ảnh rất tối, không đủ căn cứ dây -> belt=unknown",Nguyễn Minh Nam Hải
+d22_wa12.jpg,Prelabel gán thùng carton ở ghế phải là person S5 belt=fastened,fixed,"Đổi lớp thành item S5; không có người ở S5. Mảng sáng trên lưng ghế là nắng, không phải vật",Nguyễn Minh Nam Hải
+d22_wa13.jpg,Prelabel thiếu person trẻ trong ghế trẻ trái ảnh,fixed,"Thêm person S3 child, can_review=true; child_seat S3 giữ nguyên",Nguyễn Minh Nam Hải
+d22_wa14.jpg,Prelabel R_DUP_SEAT: hai box person S3 gần trùng nhau cho cùng một người,fixed,"Chỉ có một người trong ảnh; xóa box lệch (4,85,420,635), giữ một box; belt not_fastened (ngực thấy rõ, dây S3 treo ở cột B)",Nguyễn Minh Nam Hải
+d22_wa15.jpg,Prelabel gán trẻ trong ghế trẻ ghế phải là adult,fixed,"Người nhỏ trên ghế trẻ -> age=child, can_review=true",Nguyễn Minh Nam Hải
+d22_wa15.jpg,Prelabel thiếu child_seat S5,fixed,Thêm child_seat S5 (ghế trẻ có người),Nguyễn Minh Nam Hải
+d22_wa16.jpg,Prelabel gán vật ở ghế trái ảnh là person adult belt=fastened,open,"Ảnh rất tối; sau khi tăng sáng chỉ thấy quai xách của nôi, không thấy da/mặt. Lượt 1 đổi thành child_seat S3. Cần người thứ hai tăng Brightness trong CVAT để xác nhận có trẻ trong nôi hay không",Nguyễn Minh Nam Hải
+d22_wa17.jpg,Prelabel thiếu person trẻ trong ghế trẻ trái ảnh,fixed,"Thêm person S3 child, can_review=true; child_seat S5 trống giữ nguyên",Nguyễn Minh Nam Hải
+d22_wa18.jpg,Prelabel thiếu person trẻ trong nôi trái ảnh,fixed,"Tăng sáng thấy trẻ mặc đồ xanh trong nôi -> person S3 child, can_review=true, belt unknown (tối)",Nguyễn Minh Nam Hải
+d22_wa19.jpg,Prelabel gán ba lô ở ghế trái là person S3 belt=fastened,fixed,Đổi lớp thành item S3,Nguyễn Minh Nam Hải
+d22_wa19.jpg,Prelabel E_SCHEMA: person S5 thiếu belt,fixed,"Ngực thấy rõ, không có dây chéo -> not_fastened",Nguyễn Minh Nam Hải
+d22_wa05.jpg,"Ảnh rất tối, ghế trái có nôi phủ chăn; nghi có trẻ",open,Lượt 1 gán child_seat S3 và person S3 child can_review=true belt unknown theo các mảng da nhìn thấy sau khi tăng sáng. Cần xác nhận lại,Nguyễn Minh Nam Hải
+d22_wa09.jpg,"Ảnh rất tối, mảng nắng che; người ở ghế phải nghiêng về giữa",open,Lượt 1 gán person S5 adult belt unknown. Chưa xác định được có người ở S3 hay không,Nguyễn Minh Nam Hải
+d22_wa04.jpg,R_PENDING: person child can_review,confirmed,Người nhỏ ngồi trên ghế trẻ S3; giữ child và can_review,Nguyễn Minh Nam Hải
+d22_wa05.jpg,R_PENDING: person child can_review,open,Phụ thuộc kết luận mục wa05 phía trên,Nguyễn Minh Nam Hải
+d22_wa08.jpg,R_PENDING: person child can_review,confirmed,Người nhỏ trên ghế trẻ S3; giữ child và can_review,Nguyễn Minh Nam Hải
+d22_wa13.jpg,R_PENDING: person child can_review,confirmed,Trẻ sơ sinh trên ghế trẻ S3,Nguyễn Minh Nam Hải
+d22_wa15.jpg,R_PENDING: person child can_review,confirmed,Trẻ trên ghế trẻ S5,Nguyễn Minh Nam Hải
+d22_wa17.jpg,R_PENDING: person child can_review,confirmed,Trẻ trên ghế trẻ S3,Nguyễn Minh Nam Hải
+d22_wa18.jpg,R_PENDING: person child can_review,confirmed,Trẻ trong nôi S3,Nguyễn Minh Nam Hải
+d22_wa20.jpg,R_PENDING: person child can_review,confirmed,Trẻ trên ghế trẻ S5,Nguyễn Minh Nam Hải
+d22_wa03.jpg,"Pose: person S3 cúi người về trước, mặt bị tóc che",open,"Mốc đầu chỉ occluded, khoảng 4 điểm visible (<6) -> UNCERTAIN_SCOPE, lượt 1 không vẽ skeleton, giữ box OMS",Nguyễn Minh Nam Hải
+d22_wa05.jpg,Pose: trẻ trong nôi tối,open,"Không thấy mốc đầu visible, không đủ 6 điểm visible -> UNCERTAIN_SCOPE, không vẽ skeleton",Nguyễn Minh Nam Hải
+d22_wa09.jpg,Pose: người S5 trong bóng tối và mảng nắng,open,"Không có mốc đầu visible, khớp không tách được -> UNCERTAIN_SCOPE, không vẽ skeleton",Nguyễn Minh Nam Hải
+d22_wa13.jpg,"Lượt 2: item S5 (túi) đáy 495 so với 524 ở lượt 1, IoU 0.857",fixed,"Phóng to thấy thân túi tiếp tục trong bóng tối dưới phần sáng và có quai tối bên trái; lượt 2 chỉ đo phần sáng. Giữ box lượt 1 (577,312,821,524)",Nguyễn Minh Nam Hải
+d22_wa13.jpg,"Lượt 2: child_seat S3 lệch biên trái/trên vài px, IoU 0.936",ignored,"Chênh dưới 10 px, cùng lớp và ghế; giữ box lượt 1",Nguyễn Minh Nam Hải
+d22_wa08.jpg,"Pose lượt 2: person S5 điểm 6, 7 (vai) lệch 11 và 34.5 px",fixed,"Lượt 1 đặt vai ở mép cổ áo; lượt 2 đặt ở khớp vai. Chốt theo lượt 2: 6=(808,268), 7=(622,285) trong exports/after/pose.xml",Nguyễn Minh Nam Hải
+d22_wa08.jpg,Pose lượt 2: person S3 điểm 17 (cổ chân trái ảnh) lệch 6.7 px,ignored,"Chênh nhỏ, cổ chân nằm trong giày; giữ lượt 1",Nguyễn Minh Nam Hải

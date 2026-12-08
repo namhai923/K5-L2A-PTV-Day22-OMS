@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"Lượt 1 thêm trẻ bị prelabel bỏ sót ở wa13/wa17/wa18 và người S5 ở wa11. wa05, wa09, wa16 ảnh rất tối: ghi open trong review_log",Nguyễn Minh Nam Hải
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Ghế trống: wa06 S3, wa07 S3, wa16 S5, wa17 S5, wa18 S5, wa20 S3. Thêm child_seat S5 bị thiếu ở wa15",Nguyễn Minh Nam Hải
+3,Seat đúng seat map và trùng ghế có lý do?,yes,Chỉ dùng S3/S5; sửa S1 ở wa11. Trùng ghế person+child_seat là hợp lệ; bỏ box person trùng ở wa14 (R_DUP_SEAT),Nguyễn Minh Nam Hải
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,8 box child đều trên ghế trẻ/nôi và có can_review=true (8 dòng R_PENDING trong reports/before/issues.csv). Sửa adult->child ở wa15,Nguyễn Minh Nam Hải
+5,Belt khớp bằng chứng nhìn thấy?,yes,"not_fastened khi ngực thấy rõ và không có dây chéo; unknown ở wa03 S3, wa05, wa09, wa11 S5, wa12 S3, wa18 (thân bị che hoặc quá tối). Không có box nào fastened",Nguyễn Minh Nam Hải
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"Item: wa10 hộp S3 + túi S5, wa12 thùng S5, wa13 túi S5, wa19 ba lô S3; cạnh ngắn đều >100 px. Khóa cài, tựa đầu, mảng nắng không gán",Nguyễn Minh Nam Hải
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Box cắt ở mép ảnh không bật occluded; child_seat có trẻ ngồi bật occluded. Đối chiếu bằng overlay từng ảnh,Nguyễn Minh Nam Hải
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Export CVAT for images 1.1 từ task 40 (OMS, 20 ảnh, 40 box) và 41 (Pose, 8 ảnh, 7 skeleton x 17 điểm); check: n_error=0. Bản cuối export lại từ task 40/41 vào exports/after; check after: n_error=0, n_review=8",Nguyễn Minh Nam Hải
